@@ -1,0 +1,47 @@
+# Secrets — NEVER commit these
+.env
+
+# Raw data cache (large files, re-pullable)
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+
+# Trained model artifacts (re-trainable)
+models/saved/*.pkl
+models/saved/*.json
+models/saved/*.ubj
+
+# Logs (keep directory, ignore log files)
+logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter (if exploring interactively)
+.ipynb_checkpoints/
+*.ipynb
+
+# Results (commit selectively — keep edge reports, ignore backtest cache)
+results/backtest_cache/
+results/*.csv
